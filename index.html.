@@ -1,21 +1,17 @@
 <!DOCTYPE HTML>
 <html>
     <head>
-        <title>Derivado de "Desafío: escribe un poema"</title>
+        <title>Challenge: A picture-perfect trip</title>
         <meta charset="utf-8">
     </head>
-<body> 
-<h1>El eco del Silencio</h1>
-   <p>
-   En la quietud que la noche teje,<br>
-   un pensamiento en la sombra se meje.<br>
-   No hay voz, ni eco, solo un susurro leve.<br>
-   que en el alma profunda se mueve.<br>
-   <br>
-   Un recuerdo que flota, tenue luz,<br>
-   navegando en la bruma, tras la cruz,<br>
-   el tiempo avanza, incansable rio,<br>
-   llevando consigo un dulce hastio.<br>
-   </p>
+    <body>
+        <h1>The perfect trip</h1>
+        
+        <p>I would see scenes like...</p>
+        <img src= "https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/landscapes/beach-sunset.png" alt = "gay" width= "203">
+        <p>And animals like...</p>
+        <img src= "https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/animals/fox.png" alt = "gay" width= "203">
+        <p>And eat food like...</p>
+        <img src= "https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/food/grapes.png" alt = "gay" width= "203">
     </body>
-    </html>
+</html>
